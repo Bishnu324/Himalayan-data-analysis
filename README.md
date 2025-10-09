@@ -123,7 +123,7 @@ Climbing remains a male-dominated field, but Sherpas play a **critical role in e
 > *(Add your Power BI screenshots here)*
 
 <div align="center">
-  <img src="assets/expedition_dashboard.png" alt="Expedition Overview Dashboard" width="750">
+  <img src="https://github.com/Bishnu324/Himalayan-data-analysis/blob/main/Mount%20everest_page-0001.jpg" alt="Expedition Overview Dashboard" width="750">
   <img src="assets/human_cost_dashboard.png" alt="Human Cost Dashboard" width="750">
   <img src="assets/socioeconomic_dashboard.png" alt="Socio-Economic Dashboard" width="750">
 </div>
