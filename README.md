@@ -40,47 +40,18 @@ It was created as part of the **#Maven Data Analysis Challenge**, focusing on un
 ---
 
 ## 📊 A. Expedition Analysis
-
-| Metric | Insight |
-|--------|----------|
-| **Total Expeditions** | 11,000+ recorded from 1905–2024 |
-| **Summits Achieved** | 23,000+ (≈ 33% success rate) |
-| **Oxygen Usage** | 70.1% used supplemental oxygen; 29.9% did not |
-| **Trends Over Time** | Expeditions surged since the 1990s; peak in the 2010s |
-| **Seasonal Patterns** | Spring and Autumn dominate expedition seasons; Winter/Summer have fewer attempts |
-
 **🧩 Key Takeaway:**  
-Expedition volume and summit success improved over decades due to better logistics, weather forecasting, and equipment.
+Expedition volume and summit success improved over the decades due to better logistics, weather forecasting, and equipment.
 
 ---
 
 ## 🧗 B. Human Cost Analysis
-
-| Aspect | Insight |
-|--------|----------|
-| **Top Termination Causes** | Illness/AMS/Frostbite (most common), Weather (storms/high winds), Accidents |
-| **Fatalities by Age** | Majority between **20–50 years old** |
-| **Fatalities by Gender** | Males ≈ 50%, Females slightly below 50% |
-| **By Nationality** | Japan, France, and South Korea among top with 100–170 fatalities |
-| **Historical Trend** | Fatalities peaked in **1980s–1990s**, but safety improved post-2000s |
-| **Total Fatalities** | **1,158 deaths** recorded |
-
 **⚠️ Key Takeaway:**  
 Human risk remains significant, though safety has steadily improved in recent decades.
 
 ---
 
 ## 👥 C. Socio-Economic & Demographic Analysis
-
-| Category | Insight |
-|-----------|----------|
-| **Gender Distribution** | 91% male, 9% female climbers |
-| **Age Distribution** | 31–40 years dominate (≈ 21K climbers) |
-| **Occupation** | Students, military personnel, professionals |
-| **Sherpa Involvement** | 35.5% of total participants; essential support roles |
-| **Tibetan Climbers** | 1,555 recorded |
-| **Success Rate (Non-Disabled)** | 99.8% success among non-disabled climbers |
-
 **📈 Key Takeaway:**  
 Climbing remains a male-dominated field, but Sherpas play a **critical role in expedition success**, often determining overall outcomes.
 
@@ -120,8 +91,6 @@ Climbing remains a male-dominated field, but Sherpas play a **critical role in e
 
 ## 📸 Dashboard Preview
 
-> *(Add your Power BI screenshots here)*
-
 <div align="center">
   <img src="https://github.com/Bishnu324/Himalayan-data-analysis/blob/main/Mount%20everest_page-0001.jpg" alt="Expedition Overview Dashboard" width="750">
   <img src="https://github.com/Bishnu324/Himalayan-data-analysis/blob/main/Mount%20everest_page-0002.jpg" alt="Human Cost Dashboard" width="750">
@@ -129,21 +98,6 @@ Climbing remains a male-dominated field, but Sherpas play a **critical role in e
 </div>
 
 ---
-
-## 📈 Future Enhancements
-
-- Integration of **real-time expedition tracking APIs**  
-- Predictive analytics for **summit success & risk forecasting**  
-- **Interactive storytelling dashboards** with climber profiles  
-- Web-published **Power BI Service** version for public access  
-
----
-
-## 👨‍💻 Author
-
-**Bishnu Pant**  
-📍 *Data Analyst | GIS & Environmental Data Specialist*  
-🌐 [GitHub](https://github.com/Bishnu324) • [LinkedIn](https://linkedin.com/in/bishnu-pant)  
 🏷️ *#PowerBI #DataAnalytics #HimalayanExpedition #MavenChallenge*
 
 ---
